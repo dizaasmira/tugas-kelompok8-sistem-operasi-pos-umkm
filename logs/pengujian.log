@@ -1,0 +1,29 @@
+mhs@srv-toko-250660121024:~/pos-umkm-k6$ curl -s http://localhost:8090/pos/status
+{
+  "perangkat": "Terminal Kasir POS UMKM (Linux Embedded Mode)",
+  "os_kernel": "Linux 7.0.0-44-generic",
+  "host": "srv-toko-250660121024",
+  "pid": 2937,
+  "user_aktif": "mhs",
+  "total_transaksi": 0,
+  "waktu": "2026-12-09T08:41:34"
+}
+
+mhs@srv-toko-250660121024:~/pos-umkm-k6$ curl -s http://localhost:8090/pos/transaksi
+{
+  "omzet_hari_ini": 219000,
+  "riwayat": [
+    {"id": "TRX-001", "barang": "Beras Pandan Wangi 5kg", "qty": 2, "subtotal": 144000, "waktu": "08:41:34"},
+    {"id": "TRX-002", "barang": "Kopi Bubuk UMKM 250g", "qty": 3, "subtotal": 75000, "waktu": "08:41:34"}
+  ]
+}
+
+mhs@srv-toko-250660121024:~/pos-umkm-k6$ ps -o pid,user,ni,rss,vsz,%cpu,%mem,comm -C python3
+    PID USER      NI   RSS    VSZ %CPU %MEM COMMAND
+   1061 toko       0 21400  35284  0.0  1.2 python3
+   2937 mhs        0 19940  33368  0.0  1.1 python3
+Linux 7.0.0-44-generic x86_64 GNU/Linux
+               total        used        free      shared  buff/cache   available
+Mem:           1.6Gi       457Mi       241Mi       1.1Mi       1.1Gi       1.2Gi
+Swap:          2.0Gi          0B       2.0Gi
+-rwxrwxr-x 1 mhs mhs 2735 Dec  9 08:40 /home/mhs/pos-umkm-k6/pos_kasir.py
