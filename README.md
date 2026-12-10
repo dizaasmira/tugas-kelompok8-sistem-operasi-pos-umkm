@@ -72,12 +72,3 @@ pos-umkm-k6/
 - Transaksi hanya disimpan di memori dan hilang saat proses berhenti.
 - Server mendengarkan di `0.0.0.0`; untuk penggunaan nyata batasi akses lewat firewall atau ubah ke `127.0.0.1`.
 
-## Kelompok
-
-Kelas D, Kelompok D-UMKM, Program Studi S1 Informatika, Universitas Sebelas April.
-
-- Diza Asmiranda Subianto
-- Naya Naira Zahra
-- Muhammad Rizky Zamzami
-
-Dosen pengampu: Muhammad Agreindra Helmiawan, S.Kom., M.T
